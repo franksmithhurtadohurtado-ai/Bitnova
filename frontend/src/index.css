@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bitnova-dark: #090d16;
+  --color-bitnova-card: #111827;
+  --color-bitnova-cyan: #00f0ff;
+  --color-bitnova-purple: #a855f7;
+
+  --shadow-neon-cyan: 0 0 15px rgba(0, 240, 255, 0.4);
+  --shadow-neon-purple: 0 0 15px rgba(168, 85, 247, 0.4);
+}
+
+body {
+  background-color: #090d16;
+  color: #f3f4f6;
+  font-family: 'Inter', system-ui, sans-serif;
+}
